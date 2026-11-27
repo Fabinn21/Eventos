@@ -23,7 +23,7 @@ export default function EventList({ eventos, mostrarFiltros = true }) {
       )}
 
       {filtrados.length === 0 ? (
-        <p className="empty">Nenhum evento encontrado para a sua pesquisa. 😕</p>
+        <p className="empty">Nenhum evento encontrado para a sua pesquisa.</p>
       ) : (
         <div className="grid">
           {filtrados.map((e) => (

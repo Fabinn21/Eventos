@@ -29,11 +29,11 @@ export default function Cultura() {
           <p>Encontros com autores, lançamentos e muito mais.</p>
         </article>
         <article className="info-box">
-          <h3>🦸 Quadrinhos</h3>
+          <h3> Quadrinhos</h3>
           <p>HQs, mangás e artistas independentes.</p>
         </article>
         <article className="info-box">
-          <h3>🎌 Animes</h3>
+          <h3> Animes</h3>
           <p>Festivais com música, cosplay e cultura japonesa.</p>
         </article>
       </section>

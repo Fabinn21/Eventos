@@ -28,7 +28,7 @@ export default function Contato() {
           <textarea rows="5" required></textarea>
         </label>
         <button type="submit" className="btn">Enviar</button>
-        {enviado && <p className="sucesso">Mensagem enviada com sucesso! ✅</p>}
+        {enviado && <p className="sucesso">Mensagem enviada com sucesso!</p>}
       </form>
     </section>
   );

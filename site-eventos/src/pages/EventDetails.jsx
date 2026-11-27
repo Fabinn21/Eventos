@@ -32,13 +32,13 @@ export default function EventDetails() {
       <p className="descricao">{evento.descricao}</p>
 
       <ul className="info-lista">
-        <li><strong>📍 Local:</strong> {evento.local}</li>
-        <li><strong>📅 Data:</strong> {evento.data}</li>
+        <li><strong> Local:</strong> {evento.local}</li>
+        <li><strong> Data:</strong> {evento.data}</li>
       </ul>
 
       {!evento.confirmado && (
         <p className="aviso">
-          ⚠️ Data e/ou local ainda não confirmados. Consulte o site oficial para atualizações.
+           Data e/ou local ainda não confirmados. Consulte o site oficial para atualizações.
         </p>
       )}
 
