@@ -13,7 +13,19 @@ export default function Games() {
       <h1>Games e E-sports</h1>
 
       <article className="destaque" style={{ background: destaque.cor }}>
-        <span className="destaque-emoji">{destaque.emoji}</span>
+        {destaque.imagem && (
+          <img
+            src={destaque.imagem}
+            alt={destaque.imagemAlt || destaque.nome}
+            style={{
+              width: "220px",
+              height: "150px",
+              objectFit: "cover",
+              borderRadius: "10px",
+              flexShrink: 0,
+            }}
+          />
+        )}
         <div>
           <h2>{destaque.nome}</h2>
           <p>{destaque.descricao}</p>

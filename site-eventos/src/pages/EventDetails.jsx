@@ -18,9 +18,20 @@ export default function EventDetails() {
     <article className="container section">
       <Link to="/" className="voltar">← Voltar</Link>
 
-      <div className="detalhe-img" style={{ background: evento.cor }}>
-        <span>{evento.emoji}</span>
+      <div className="detalhe-img" style={{ background: evento.cor, overflow: "hidden" }}>
+        {evento.imagem && (
+          <img
+            src={evento.imagem}
+            alt={evento.imagemAlt || evento.nome}
+            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+          />
+        )}
       </div>
+      {evento.imagemCredito && (
+        <p className="muted" style={{ fontSize: "0.85rem", marginTop: "0.4rem" }}>
+          Foto: {evento.imagemCredito}
+        </p>
+      )}
 
       <h1>{evento.nome}</h1>
       <div className="tags">
@@ -32,13 +43,13 @@ export default function EventDetails() {
       <p className="descricao">{evento.descricao}</p>
 
       <ul className="info-lista">
-        <li><strong> Local:</strong> {evento.local}</li>
-        <li><strong> Data:</strong> {evento.data}</li>
+        <li><strong>Local:</strong> {evento.local}</li>
+        <li><strong>Data:</strong> {evento.data}</li>
       </ul>
 
       {!evento.confirmado && (
         <p className="aviso">
-           Data e/ou local ainda não confirmados. Consulte o site oficial para atualizações.
+          Data e/ou local ainda não confirmados. Consulte o site oficial para atualizações.
         </p>
       )}
 
