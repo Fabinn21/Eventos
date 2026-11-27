@@ -93,7 +93,21 @@ ul { list-style: none; }
   transition: transform 0.25s, box-shadow 0.25s;
 }
 .card:hover { transform: translateY(-6px); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5); }
-.card-img { height: 140px; display: grid; place-items: center; font-size: 3.5rem; }
+.card-img {
+  height: 160px;
+  overflow: hidden;
+  font-size: 0.9rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
 .card-body p { color: var(--muted); font-size: 0.95rem; }
 .card-body .btn { align-self: flex-start; }
@@ -141,7 +155,6 @@ ul { list-style: none; }
   border-radius: var(--raio);
   margin-bottom: 10px;
 }
-.destaque-emoji { font-size: 4rem; }
 .destaque p { margin: 8px 0 16px; }
 .info-box { background: var(--card); padding: 20px; border-radius: var(--raio); }
 .info-box p { color: var(--muted); }
@@ -150,12 +163,21 @@ ul { list-style: none; }
 .voltar { color: var(--muted); display: inline-block; margin-bottom: 16px; }
 .voltar:hover { color: var(--texto); }
 .detalhe-img {
-  height: 220px;
+  height: 260px;
   border-radius: var(--raio);
-  display: grid;
-  place-items: center;
-  font-size: 5rem;
+  overflow: hidden;
+  font-size: 1rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 20px;
+}
+.detalhe-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 .descricao { margin: 16px 0; }
 .info-lista { background: var(--card); padding: 16px; border-radius: var(--raio); margin-bottom: 16px; }
@@ -167,7 +189,7 @@ ul { list-style: none; }
   margin-bottom: 20px;
 }
 .atracoes { margin-bottom: 24px; }
-.atracoes li::before { content: "✨ "; }
+.atracoes li::before { content: "• "; color: var(--laranja); font-weight: bold; }
 .atracoes li { padding: 4px 0; }
 
 
